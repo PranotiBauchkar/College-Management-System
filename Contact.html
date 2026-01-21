@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+<body>
+    <header>
+    
+        <nav class="bg-white shadow-lg">
+            <div class="max-w-6xl mx-auto px-4">
+             <div class="flex justify-between">
+              <div class="flex space-x-7">
+               <div>
+                <!-- Website Logo -->
+                <a class="flex items-center py-4 px-2" href="#">
+                 <img alt="Logo" class="h-8 w-8 mr-2" src="images/logo.jpg"/>
+                 <span class="font-semibold text-gray-500 text-lg">
+                  
+                 </span>
+                </a>
+               </div>
+               <!-- Primary Navbar items -->
+                <div class="ml-auto">
+               <div class="hidden md:flex items-center space-x-1 ">
+                <a class="py-4 px-2 text-gray-500 border-red-500 font-semibold" href="index.html">
+                 Home
+                </a>
+                <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="About.html">
+                 About
+                </a>
+                <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="Sports.html">
+                 Sports
+                </a>
+                <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="Gym.html">
+                    Gym
+                   </a>
+                   <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="counsil.html">
+                    Announcement
+                   </a>
+                <a class="py-4 px-2 text-red-500 border-b-4 font-semibold hover:text-red-500 transition duration-300" href="Contact.html">
+                 Contact
+                </a>
+               </div>
+              </div>
+            </div>
+              <!-- Secondary Navbar items -->
+              
+              <!-- Mobile menu button -->
+              <div class="md:hidden flex items-center">
+               <button class="outline-none mobile-menu-button">
+                <svg class="w-6 h-6 text-gray-500 hover:text-red-500" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" x-show="!showMenu">
+                 <path d="M4 6h16M4 12h16M4 18h16">
+                 </path>
+                </svg>
+               </button>
+              </div>
+             </div>
+            </div>
+            <!-- mobile menu -->
+            <div class="hidden mobile-menu">
+             <ul class="">
+              <li class="active">
+               <a class="block text-sm px-2 py-4 text-white bg-red-500 font-semibold" href="index.html">
+                Home
+               </a>
+              </li>
+              <li>
+               <a class="block text-sm px-2 py-4 hover:bg-red-500 transition duration-300" href="#about">
+                About
+               </a>
+              </li>
+              <li>
+               <a class="block text-sm px-2 py-4 hover:bg-red-500 transition duration-300" href="#services">
+                Services
+               </a>
+              </li>
+              <li>
+               <a class="block text-sm px-2 py-4 hover:bg-red-500 transition duration-300" href="#contact">
+                Contact
+               </a>
+              </li>
+             </ul>
+            </div>
+            <script>
+             const btn = document.querySelector("button.mobile-menu-button");
+                     const menu = document.querySelector(".mobile-menu");
+         
+                     btn.addEventListener("click", () => {
+                         menu.classList.toggle("hidden");
+                     });
+            </script>
+</header>
+
+<section class=" flex justify-center items-center h-screen p-10">
+    <div class="bg-white rounded-lg  max-w-4xl flex">
+        <!-- Left Image Area -->
+        <div class="w-1/2">
+            <img src="images/cont.jpeg" alt="Contact" class="object-cover h-full w-full rounded-l-lg">
+        </div>
+
+        <!-- Right Form Area -->
+        <div class="w-1/2 p-6 flex flex-col justify-center">
+            <h1 class="text-3xl font-bold mb-4">Contact Us</h1>
+            <form class="flex flex-col" action="contact_form.php" method="POST">
+                <label class="mb-2 font-semibold">Full Name</label>
+                <input type="text" name="full_name" class="border border-gray-300 p-2 rounded mb-4" placeholder="Your Name" required>
+                
+                <label class="mb-2 font-semibold">E-mail</label>
+                <input type="email" name="email" class="border border-gray-300 p-2 rounded mb-4" placeholder="Your Email" required>
+                
+                <label class="mb-2 font-semibold">Message</label>
+                <textarea name="message" class="border border-gray-300 p-2 rounded mb-4" placeholder="Your Message" required></textarea>
+                
+                <button type="submit" class="bg-black text-white py-2 rounded shadow hover:bg-gray-800">Contact Us</button>
+            </form>
+            
+            <div class="mt-4">
+                <p>Contact: <a href="mailto:hi@fashion.com" class="text-blue-500">grwptasgaon.dte@gmail.com</a></p>
+                <p>Manerajuri Road, Tasgaon.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="col-lg-12 col-md-12">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3814.8973674224508!2d74.61863701432262!3d17.028703588294476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc13fb4c70486d7%3A0xc632a046d173c251!2sGovernment%20Residence%20Women%20Polytechnic!5e0!3m2!1sen!2sin!4v1590088711950!5m2!1sen!2sin" width="1320" height="350" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+    </div>
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="container mx-auto flex justify-between">
+            <!-- Left Section -->
+            <div class="w-1/3">
+                <div class="flex items-center mb-2">
+                    <img src="images/logo.jpg" alt="Logo" class="h-8 mr-2">
+                    <h1 class="text-xl font-bold">GRWPT</h1>
+                </div>
+                <p>GRWPT has established itself as a leading IT Services and IT corporate training centre in Kolhapur.</p>
+                <div class="flex space-x-4 mt-4">
+                    <a href="#" class="hover:text-yellow-400"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-yellow-400"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="mt-5">
+                    <span class="font-bold">VISITOR COUNTER</span>
+                    <button class="bg-yellow-400 text-gray-800 rounded-full py-2 px-4 ml-2">29671</button>
+                </div>
+            </div>
+            
+            <!-- Right Section -->
+            <div class="w-1/3">
+                <h2 class="text-lg font-bold mb-4">QUICK LINKS</h2>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="hover:text-yellow-400">Home</a></li>
+                    <li><a href="About.html" class="hover:text-yellow-400">About Us</a></li>
+                    <li><a href="Sports.html" class="hover:text-yellow-400">Sports</a></li>
+                    <li><a href="Gym.html" class="hover:text-yellow-400">Gym</a></li>
+                    <li><a href="counsil.html" class="hover:text-yellow-400">Announcement</a></li>
+                    <li><a href="Contact.html" class="hover:text-yellow-400">Contact Us</a></li>
+                </ul>
+            </div>
+    
+            <div class="w-1/3">
+                <h2 class="text-lg font-bold mb-4">ADDRESS</h2>
+                <p>Government Residence Women Polytechnic, Tasgaon<br>Manerajuri Road, Tasgaon, Dist: Sangli ( M.S.)<br>Pin Code : 416 312</p>
+                <p class="mt-2">📞 <a href="tel:8830721250" class="hover:text-yellow-400">02346 250 447</a> | <a href="tel:9503316973" class="hover:text-yellow-400">02346 250 448</a></p>
+                <p class="mt-2">📧 <a href="mailto:platominds@gmail.com" class="hover:text-yellow-400">grwptasgaon.dte@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="text-center py-4 border-t border-gray-700 mt-5">
+            <p>©2025 GRWPT Gymkhana  | All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

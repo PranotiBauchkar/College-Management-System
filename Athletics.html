@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+    
+        <nav class="bg-white shadow-lg ">
+            <div class="max-w-6xl mx-auto px-4">
+             <div class="flex justify-between">
+              <div class="flex space-x-7">
+               <div>
+                <!-- Website Logo -->
+                <a class="flex items-center py-4 px-2" href="#">
+                 <img alt="Logo" class="h-8 w-8 mr-2" src="images/logo.jpg"/>
+                 <span class="font-semibold text-gray-500 text-lg">
+                  
+                 </span>
+                </a>
+               </div>
+               <!-- Primary Navbar items -->
+                <div class="ml-auto">
+               <div class="hidden md:flex items-center space-x-1 ">
+                <a class="py-4 px-2 text-gray-500   font-semibold" href="index.html">
+                 Home
+                </a>
+                <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="About.html">
+                 About
+                </a>
+                <a class="py-4 px-2 text-red-500 font-semibold hover:text-red-500 transition duration-300" href="Sports.html">
+                 Sports
+                </a>
+                <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="Gym.html">
+                    Gym
+                   </a>
+                   <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="counsil.html">
+                    Announcement
+                   </a>
+                <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="Contact.html">
+                 Contact
+                </a>
+               </div>
+              </div>
+            </div>
+              <!-- Secondary Navbar items -->
+              <div class="hidden md:flex items-center space-x-3">
+                <a class="py-2 px-2 font-medium text-gray-500 rounded hover:bg-red-400 transition duration-300" href="counsil.html">
+                    Announcement
+                </a>
+              </div>
+              <!-- Mobile menu button -->
+              <div class="md:hidden flex items-center">
+               <button class="outline-none mobile-menu-button">
+                <svg class="w-6 h-6 text-gray-500 hover:text-red-500" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" x-show="!showMenu">
+                 <path d="M4 6h16M4 12h16M4 18h16">
+                 </path>
+                </svg>
+               </button>
+              </div>
+             </div>
+            </div>
+            <!-- mobile menu -->
+            <div class="hidden mobile-menu">
+             <ul class="">
+              <li class="active">
+               <a class="block text-sm px-2 py-4 text-white bg-red-500 font-semibold" href="index.html">
+                Home
+               </a>
+              </li>
+              <li>
+               <a class="block text-sm px-2 py-4 hover:bg-red-500 transition duration-300" href="#about">
+                About
+               </a>
+              </li>
+              <li>
+               <a class="block text-sm px-2 py-4 hover:bg-red-500 transition duration-300" href="#services">
+                Services
+               </a>
+              </li>
+              <li>
+               <a class="block text-sm px-2 py-4 hover:bg-red-500 transition duration-300" href="#contact">
+                Contact
+               </a>
+              </li>
+             </ul>
+            </div>
+            <script>
+             const btn = document.querySelector("button.mobile-menu-button");
+                     const menu = document.querySelector(".mobile-menu");
+         
+                     btn.addEventListener("click", () => {
+                         menu.classList.toggle("hidden");
+                     });
+            </script>
+</header>
+    <section>
+        <div class="container mx-auto p-4">
+            <h1 class="text-3xl font-bold text-center mb-8">
+             Athletics Sports
+            </h1>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+             <!-- Card 1 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a sprinter running on a track" class="w-full h-48 object-cover" src="images/nicolas-hoizey--4trKf0Kbow-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                100m Sprint
+               </h2>
+               <p class="text-gray-700">
+                The 100m sprint is a short-distance race in track and field competitions.
+               </p>
+              </div>
+             </div>
+             <!-- Card 2 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a long jumper in mid-air during a jump" class="w-full h-48 object-cover" src="images/zach-lucero-x_x3RPpDbII-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Long Jump
+               </h2>
+               <p class="text-gray-700">
+                The long jump is a track and field event where athletes combine speed, strength, and agility.
+               </p>
+              </div>
+             </div>
+             <!-- Card 3 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a high jumper clearing the bar" class="w-full h-48 object-cover" src="images/andre-ouellet-37X0N_UYw6k-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                High Jump
+               </h2>
+               <p class="text-gray-700">
+                The high jump is a track and field event in which athletes must jump over a horizontal bar.
+               </p>
+              </div>
+             </div>
+             <!-- Card 4 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a pole vaulter in mid-air" class="w-full h-48 object-cover" src="images/magdalena-rodriguez-KUbqrhGfUKE-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Pole Vault
+               </h2>
+               <p class="text-gray-700">
+                The pole vault is a track and field event in which an athlete uses a long, flexible pole as an aid to jump over a bar.
+               </p>
+              </div>
+             </div>
+             <!-- Card 5 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a discus thrower in action" class="w-full h-48 object-cover" src="images/jakub-klucky-1YzSkGj2X7o-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Discus Throw
+               </h2>
+               <p class="text-gray-700">
+                The discus throw is a track and field event in which an athlete throws a heavy disc—called a discus—in an attempt to mark a farther distance than their competitors.
+               </p>
+              </div>
+             </div>
+             <!-- Card 6 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a javelin thrower in action" class="w-full h-48 object-cover" src="images/amine-mouzaoui-hYz9zszim3w-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Javelin Throw
+               </h2>
+               <p class="text-gray-700">
+                The javelin throw is a track and field event where the javelin, a spear about 2.5 m (8 ft 2 in) in length, is thrown.
+               </p>
+              </div>
+             </div>
+             <!-- Card 7 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a shot putter in action" class="w-full h-48 object-cover" src="images/magdalena-rodriguez-KUbqrhGfUKE-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Shot Put
+               </h2>
+               <p class="text-gray-700">
+                The shot put is a track and field event involving "putting" (throwing in a pushing motion) a heavy spherical object—the shot—as far as possible.
+               </p>
+              </div>
+             </div>
+             <!-- Card 8 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a hurdler clearing a hurdle" class="w-full h-48 object-cover" src="images/quino-al-wpALJO7ODhI-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                110m Hurdles
+               </h2>
+               <p class="text-gray-700">
+                The 110m hurdles is a track and field event for men, where athletes must clear a series of hurdles while running at speed.
+               </p>
+              </div>
+             </div>
+             <!-- Card 9 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a marathon runner in action" class="w-full h-48 object-cover" src="images/xiaozhixuan-XFCaqva_zcU-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Marathon
+               </h2>
+               <p class="text-gray-700">
+                The marathon is a long-distance race with an official distance of 42.195 kilometers (26.219 miles), usually run as a road race.
+               </p>
+              </div>
+             </div>
+             <!-- Card 10 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a relay team passing the baton" class="w-full h-48 object-cover" src="images/zach-lucero-x_x3RPpDbII-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                4x100m Relay
+               </h2>
+               <p class="text-gray-700">
+                The 4x100m relay is a track and field event in which teams of four runners each complete 100 meters of the race, passing a baton to the next runner.
+               </p>
+              </div>
+             </div>
+             <!-- Card 11 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a triple jumper in mid-air" class="w-full h-48 object-cover" src="images/andre-ouellet-37X0N_UYw6k-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Triple Jump
+               </h2>
+               <p class="text-gray-700">
+                The triple jump is a track and field event, similar to the long jump, but involving a hop, a step, and a jump.
+               </p>
+              </div>
+             </div>
+             <!-- Card 12 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a hammer thrower in action" class="w-full h-48 object-cover" src="images/jakub-klucky-1YzSkGj2X7o-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Hammer Throw
+               </h2>
+               <p class="text-gray-700">
+                The hammer throw is a track and field event in which a heavy weight at the end of a wire is thrown for distance.
+               </p>
+              </div>
+             </div>
+             <!-- Card 13 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a steeplechase runner clearing a water jump" class="w-full h-48 object-cover" src="images/chris-aR-o_3b760U-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                3000m Steeplechase
+               </h2>
+               <p class="text-gray-700">
+                The 3000m steeplechase is a distance track running event with barriers and water jumps.
+               </p>
+              </div>
+             </div>
+             <!-- Card 14 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a racewalker in action" class="w-full h-48 object-cover" src="images/xiaozhixuan-XFCaqva_zcU-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Racewalking
+               </h2>
+               <p class="text-gray-700">
+                Racewalking is a long-distance discipline within the sport of athletics. It is different from running in that one foot must appear to be in contact with the ground at all times.
+               </p>
+              </div>
+             </div>
+             <!-- Card 15 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a decathlete competing in various events" class="w-full h-48 object-cover" src="images/jakub-klucky-1YzSkGj2X7o-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Decathlon
+               </h2>
+               <p class="text-gray-700">
+                The decathlon is a combined event in athletics consisting of ten track and field events. The word decathlon is of Greek origin (from δέκα, déka, meaning "ten" and ἄθλος, áthlos, or ἄθλον, áthlon, meaning "contest" or "prize").
+               </p>
+              </div>
+             </div>
+            </div>
+            <div class="text-center mt-8">
+                <button class="bg-red-500 text-white font-bold py-2 px-4 rounded hover:bg-red-600"><a href="AthleticsForm.html">
+                 Participate in the Event</a>
+                </button>
+               </div>
+    </section>
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="container mx-auto flex justify-between">
+            <!-- Left Section -->
+            <div class="w-1/3">
+                <div class="flex items-center mb-2">
+                    <img src="images/logo.jpg" alt="Logo" class="h-8 mr-2">
+                    <h1 class="text-xl font-bold">GRWPT</h1>
+                </div>
+                <p>GRWPT has established itself as a leading IT Services and IT corporate training centre in Kolhapur.</p>
+                <div class="flex space-x-4 mt-4">
+                    <a href="#" class="hover:text-yellow-400"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-yellow-400"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="mt-5">
+                    <span class="font-bold">VISITOR COUNTER</span>
+                    <button class="bg-yellow-400 text-gray-800 rounded-full py-2 px-4 ml-2">29671</button>
+                </div>
+            </div>
+            
+            <!-- Right Section -->
+            <div class="w-1/3">
+                <h2 class="text-lg font-bold mb-4">QUICK LINKS</h2>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="hover:text-yellow-400">Home</a></li>
+                    <li><a href="About.html" class="hover:text-yellow-400">About Us</a></li>
+                    <li><a href="Sports.html" class="hover:text-yellow-400">Sports</a></li>
+                    <li><a href="Gym.html" class="hover:text-yellow-400">Gym</a></li>
+                    <li><a href="counsil.html" class="hover:text-yellow-400">Announcement</a></li>
+                    <li><a href="Contact.html" class="hover:text-yellow-400">Contact Us</a></li>
+                </ul>
+            </div>
+    
+            <div class="w-1/3">
+                <h2 class="text-lg font-bold mb-4">ADDRESS</h2>
+                <p>Government Residence Women Polytechnic, Tasgaon<br>Manerajuri Road, Tasgaon, Dist: Sangli ( M.S.)<br>Pin Code : 416 312</p>
+                <p class="mt-2">📞 <a href="tel:8830721250" class="hover:text-yellow-400">02346 250 447</a> | <a href="tel:9503316973" class="hover:text-yellow-400">02346 250 448</a></p>
+                <p class="mt-2">📧 <a href="mailto:platominds@gmail.com" class="hover:text-yellow-400">grwptasgaon.dte@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="text-center py-4 border-t border-gray-700 mt-5">
+            <p>©2025 GRWPT Gymkhana  | All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

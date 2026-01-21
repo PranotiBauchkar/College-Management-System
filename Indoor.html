@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+    
+        <nav class="bg-white shadow-lg ">
+            <div class="max-w-6xl mx-auto px-4">
+             <div class="flex justify-between">
+              <div class="flex space-x-7">
+               <div>
+                <!-- Website Logo -->
+                <a class="flex items-center py-4 px-2" href="#">
+                 <img alt="Logo" class="h-8 w-8 mr-2" src="images/logo.jpg"/>
+                 <span class="font-semibold text-gray-500 text-lg">
+                  
+                 </span>
+                </a>
+               </div>
+               <!-- Primary Navbar items -->
+                <div class="ml-auto">
+               <div class="hidden md:flex items-center space-x-1 ">
+                <a class="py-4 px-2 text-gray-500   font-semibold" href="index.html">
+                 Home
+                </a>
+                <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="About.html">
+                 About
+                </a>
+                <a class="py-4 px-2 text-red-500 font-semibold hover:text-red-500 transition duration-300" href="Sports.html">
+                 Sports
+                </a>
+                <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="Gym.html">
+                    Gym
+                   </a>
+                   <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="counsil.html">
+                    Announcement
+                   </a>
+                <a class="py-4 px-2 text-gray-500 font-semibold hover:text-red-500 transition duration-300" href="Contact.html">
+                 Contact
+                </a>
+               </div>
+              </div>
+            </div>
+              <!-- Secondary Navbar items -->
+              <div class="hidden md:flex items-center space-x-3">
+                <a class="py-2 px-2 font-medium text-gray-500 rounded hover:bg-red-400 transition duration-300" href="counsil.html">
+                    Announcement
+                </a>
+              </div>
+              <!-- Mobile menu button -->
+              <div class="md:hidden flex items-center">
+               <button class="outline-none mobile-menu-button">
+                <svg class="w-6 h-6 text-gray-500 hover:text-red-500" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" x-show="!showMenu">
+                 <path d="M4 6h16M4 12h16M4 18h16">
+                 </path>
+                </svg>
+               </button>
+              </div>
+             </div>
+            </div>
+            <!-- mobile menu -->
+            <div class="hidden mobile-menu">
+             <ul class="">
+              <li class="active">
+               <a class="block text-sm px-2 py-4 text-white bg-red-500 font-semibold" href="index.html">
+                Home
+               </a>
+              </li>
+              <li>
+               <a class="block text-sm px-2 py-4 hover:bg-red-500 transition duration-300" href="#about">
+                About
+               </a>
+              </li>
+              <li>
+               <a class="block text-sm px-2 py-4 hover:bg-red-500 transition duration-300" href="#services">
+                Services
+               </a>
+              </li>
+              <li>
+               <a class="block text-sm px-2 py-4 hover:bg-red-500 transition duration-300" href="#contact">
+                Contact
+               </a>
+              </li>
+             </ul>
+            </div>
+            <script>
+             const btn = document.querySelector("button.mobile-menu-button");
+                     const menu = document.querySelector(".mobile-menu");
+         
+                     btn.addEventListener("click", () => {
+                         menu.classList.toggle("hidden");
+                     });
+            </script>
+</header>
+    <section>
+        <div class="container mx-auto p-4">
+            <h1 class="text-3xl font-bold text-center mb-8">
+             Indoor Sports Cards
+            </h1>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+             <!-- Card 1 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a basketball player making a slam dunk" class="w-full h-48 object-cover" src="images/august-phlieger-CREqtqgBFcU-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Basketball
+               </h2>
+               <p class="text-gray-700">
+                Basketball is a team sport where two teams, most commonly of five players each, opposing one another on a rectangular court.
+               </p>
+              </div>
+             </div>
+             <!-- Card 2 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a volleyball player spiking the ball" class="w-full h-48 object-cover" src="images/jannes-glas-0NaQQsLWLkA-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Volleyball
+               </h2>
+               <p class="text-gray-700">
+                Volleyball is a team sport in which two teams of six players are separated by a net.
+               </p>
+              </div>
+             </div>
+             <!-- Card 3 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a badminton player hitting a shuttlecock" class="w-full h-48 object-cover" src="images/muktasim-azlan-rjWfNR_AC5g-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Badminton
+               </h2>
+               <p class="text-gray-700">
+                Badminton is a racquet sport played using racquets to hit a shuttlecock across a net.
+               </p>
+              </div>
+             </div>
+             <!-- Card 4 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a table tennis player in action" class="w-full h-48 object-cover" src="images/ivan-cortez-c9aGBqkeoE4-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Table Tennis
+               </h2>
+               <p class="text-gray-700">
+                Table tennis, also known as ping-pong, is a sport in which two or four players hit a lightweight ball back and forth across a table using small solid rackets.
+               </p>
+              </div>
+             </div>
+             <!-- Card 5 -->
+             
+             <!-- Card 6 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a gymnast performing on the balance beam" class="w-full h-48 object-cover" src="images/eugene-lim-pOwltFP-q30-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Gymnastics
+               </h2>
+               <p class="text-gray-700">
+                Gymnastics is a sport that includes physical exercises requiring balance, strength, flexibility, agility, coordination, and endurance.
+               </p>
+              </div>
+             </div>
+             <!-- Card 7 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a swimmer diving into a pool" class="w-full h-48 object-cover" src="images/gentrit-sylejmani-JjUyjE-oEbM-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Swimming
+               </h2>
+               <p class="text-gray-700">
+                Swimming is an individual or team racing sport that requires the use of one's entire body to move through water.
+               </p>
+              </div>
+             </div>
+             <!-- Card 8 -->
+             
+             <!-- Card 9 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a wrestler in action" class="w-full h-48 object-cover" src="images/chris-chow-TxxSLvOvfCk-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Wrestling
+               </h2>
+               <p class="text-gray-700">
+                Wrestling is a combat sport involving grappling-type techniques such as clinch fighting, throws and takedowns, joint locks, pins, and other grappling holds.
+               </p>
+              </div>
+             </div>
+             <!-- Card 10 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a boxer in action" class="w-full h-48 object-cover" src="images/chris-kendall-sJ6az6-T1u8-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Boxing
+               </h2>
+               <p class="text-gray-700">
+                Boxing is a combat sport in which two people, usually wearing protective gloves and other protective equipment such as hand wraps and mouthguards, throw punches at each other for a predetermined amount of time in a boxing ring.
+               </p>
+              </div>
+             </div>
+             <!-- Card 11 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a weightlifter lifting a barbell" class="w-full h-48 object-cover" src="images/victor-freitas-nA0UDNDbxys-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Weightlifting
+               </h2>
+               <p class="text-gray-700">
+                Weightlifting is a sport in which the athlete attempts a maximum-weight single lift of a barbell loaded with weight plates.
+               </p>
+              </div>
+             </div>
+             <!-- Card 12 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a karateka performing a high kick" class="w-full h-48 object-cover" src="images/uriel-soberanes-ngd2uo1eyZg-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Karate
+               </h2>
+               <p class="text-gray-700">
+                Karate is a martial art developed in the Ryukyu Kingdom. It developed from the indigenous Ryukyuan martial arts under the influence of Kung Fu, particularly Fujian White Crane.
+               </p>
+              </div>
+             </div>
+             <!-- Card 13 -->
+            
+             <!-- Card 14 -->
+             
+             <!-- Card 15 -->
+             <div class="bg-white shadow-md rounded-lg overflow-hidden">
+              <img alt="Image of a handball player shooting the ball" class="w-full h-48 object-cover" src="images/miguel-puig-phU8NHF85rU-unsplash.jpg"/>
+              <div class="p-4">
+               <h2 class="text-xl font-bold mb-2">
+                Handball
+               </h2>
+               <p class="text-gray-700">
+                Handball is a team sport in which two teams of seven players each (six outfield players and a goalkeeper) pass a ball using their hands with the aim of throwing it into the goal of the other team.
+               </p>
+              </div>
+             </div>
+            </div>
+            <div class="text-center mt-8">
+             <button class="bg-red-500 text-white font-bold py-2 px-4 rounded hover:bg-red-600">
+             <a href="IndoorForm.html"> Participate in the Event</a>
+             </button>
+            </div>
+    </section>
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="container mx-auto flex justify-between">
+            <!-- Left Section -->
+            <div class="w-1/3">
+                <div class="flex items-center mb-2">
+                    <img src="images/logo.jpg" alt="Logo" class="h-8 mr-2">
+                    <h1 class="text-xl font-bold">GRWPT</h1>
+                </div>
+                <p>GRWPT has established itself as a leading IT Services and IT corporate training centre in Kolhapur.</p>
+                <div class="flex space-x-4 mt-4">
+                    <a href="#" class="hover:text-yellow-400"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-yellow-400"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="mt-5">
+                    <span class="font-bold">VISITOR COUNTER</span>
+                    <button class="bg-yellow-400 text-gray-800 rounded-full py-2 px-4 ml-2">29671</button>
+                </div>
+            </div>
+            
+            <!-- Right Section -->
+            <div class="w-1/3">
+                <h2 class="text-lg font-bold mb-4">QUICK LINKS</h2>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="hover:text-yellow-400">Home</a></li>
+                    <li><a href="About.html" class="hover:text-yellow-400">About Us</a></li>
+                    <li><a href="Sports.html" class="hover:text-yellow-400">Sports</a></li>
+                    <li><a href="Gym.html" class="hover:text-yellow-400">Gym</a></li>
+                    <li><a href="counsil.html" class="hover:text-yellow-400">Announcement</a></li>
+                    <li><a href="Contact.html" class="hover:text-yellow-400">Contact Us</a></li>
+                </ul>
+            </div>
+    
+            <div class="w-1/3">
+                <h2 class="text-lg font-bold mb-4">ADDRESS</h2>
+                <p>Government Residence Women Polytechnic, Tasgaon<br>Manerajuri Road, Tasgaon, Dist: Sangli ( M.S.)<br>Pin Code : 416 312</p>
+                <p class="mt-2">📞 <a href="tel:8830721250" class="hover:text-yellow-400">02346 250 447</a> | <a href="tel:9503316973" class="hover:text-yellow-400">02346 250 448</a></p>
+                <p class="mt-2">📧 <a href="mailto:platominds@gmail.com" class="hover:text-yellow-400">grwptasgaon.dte@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="text-center py-4 border-t border-gray-700 mt-5">
+            <p>©2025 GRWPT Gymkhana  | All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
